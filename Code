@@ -1,7 +1,7 @@
 a=int(input())
 s=[]
 for i in range (a):
-   grades=input("Введите количество студентов:").split()
+   grades=input("Введите оценки студентов:").split()
    s.append(grades)
 
 for j in s:
